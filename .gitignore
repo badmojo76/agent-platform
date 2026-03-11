@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+.npm
+
+# Next.js
+.next/
+out/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Database (data is runtime)
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# Misc
+.DS_Store
+*.log
